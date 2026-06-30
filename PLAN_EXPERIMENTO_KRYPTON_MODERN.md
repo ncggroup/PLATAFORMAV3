@@ -38,7 +38,7 @@ Stack inicial:
 ```text
 .NET 10
 WinForms
-C#
+VB.NET
 Krypton Toolkit
 Docker SDK build
 ```
@@ -412,7 +412,7 @@ Uso de Docker:
 Ejecucion visual en Windows:
 
 ```powershell
-dotnet run --project src\Plataforma.KryptonModern\Plataforma.KryptonModern.csproj
+dotnet run --project src\Plataforma.KryptonModern\Plataforma.KryptonModern.vbproj
 ```
 
 Uso de Windows:

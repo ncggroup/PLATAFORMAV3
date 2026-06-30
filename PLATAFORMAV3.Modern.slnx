@@ -1,5 +1,5 @@
 <Solution>
   <Folder Name="/src/">
-    <Project Path="src/Plataforma.KryptonModern/Plataforma.KryptonModern.csproj" />
+    <Project Path="src/Plataforma.KryptonModern/Plataforma.KryptonModern.vbproj" />
   </Folder>
 </Solution>

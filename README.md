@@ -32,5 +32,5 @@ Docker valida compilacion, pero no abre la ventana WinForms. Para ver cambios
 visuales, ejecutar el proyecto en Windows:
 
 ```bash
-dotnet run --project src/Plataforma.KryptonModern/Plataforma.KryptonModern.csproj
+dotnet run --project src/Plataforma.KryptonModern/Plataforma.KryptonModern.vbproj
 ```
